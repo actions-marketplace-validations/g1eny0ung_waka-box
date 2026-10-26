@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [6.4.0] - 2026-10-26
+
+### Changed
+
+- Document how to replace the `WAKATIME_API_KEY` secret with a WakaTime OAuth token to read stats.
+- Upgrade Bun to 1.4.4 and `actions/checkout` to v7.
+- Upgrade the bundled GitHub API client to Octokit 22 and rebuild `dist/index.js`.
+
 ## [6.3.2] - 2026-03-15
 
 ### Changed
