@@ -14,13 +14,23 @@
 >
 > 📌✨ For more pinned-gist projects like this one, check out: <https://github.com/matchai/awesome-pinned-gists>
 
+> [!IMPORTANT]
+> WakaTime now requires an OAuth token to read stats. API keys are write-only. See the [WakaTime authentication docs](https://wakatime.com/developers#authentication).
+>
+> If you already use this action with WakaTime, replace your existing credential:
+>
+> 1. Copy your personal OAuth token from <https://wakatime.com/oauth>.
+> 2. Open your repository's **Settings > Secrets and variables > Actions > Repository secrets**.
+> 3. Update `WAKATIME_API_KEY` with the OAuth token. Keep the secret name and workflow unchanged.
+> 4. Run the workflow from the **Actions** tab and check that your gist updates.
+
 ## Prep work
 
 1. Create a new public GitHub Gist (<https://gist.github.com/>).
 1. Create a token with the `gist` scope and copy it (<https://github.com/settings/tokens/new>).
 1. (Optional) Create a WakaTime account (<https://wakatime.com/signup>).
 1. In your WakaTime profile settings (<https://wakatime.com/settings/profile>), ensure `Display languages, editors, os, categories publicly` is checked.
-1. In your account settings, copy the existing WakaTime API Key (<https://wakatime.com/settings/api-key>).
+1. Copy your personal WakaTime OAuth token (<https://wakatime.com/oauth>).
 
 ## Usage
 
@@ -46,7 +56,7 @@
 
    - `WAKATIME_API_KEY`
 
-     The API key for your WakaTime account.
+     Your personal WakaTime OAuth token. Keep the name `WAKATIME_API_KEY` even though the value is an OAuth token. For a WakaTime-compatible backend such as Wakapi, use the API key provided by that backend.
 
    - `WAKATIME_BASE_URL` (Optional)
 
